@@ -1,6 +1,3 @@
-Night Mode
-----------
-
 `/usr/sbin/color.sh [on|off]`
 
 The script takes `on` and `off` arguments to switch between color and monochrome
